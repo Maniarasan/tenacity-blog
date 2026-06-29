@@ -1,5 +1,5 @@
 ---
-title: Welcome to tenacity-blog-test3
+title: Welcome to tenacity-blog-test
 hidden: false
 ---
 <Callout icon="📘" theme="info">
